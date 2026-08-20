@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/AICommentModeration.API/AICommentModeration.API.csproj" />
+    <Project Path="backend/AICommentModeration.Tests/AICommentModeration.Tests.csproj" />
+  </Folder>
+</Solution>
