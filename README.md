@@ -85,11 +85,7 @@ GEMINI_MODEL=gemini-3.5-flash
 cd backend/AICommentModeration.API
 dotnet run
 ```
-The backend will launch at:
-- **API URL**: `http://localhost:5000`
-- **Swagger Documentation**: `http://localhost:5000/swagger`
 
----
 
 ### 4. Run the Frontend UI
 In a new terminal:
@@ -98,8 +94,6 @@ cd frontend/moderation-ui
 npm install
 npm run dev
 ```
-The frontend will launch at:
-- **Web App**: `http://localhost:5173`
 
 ---
 
